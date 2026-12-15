@@ -1,24 +1,22 @@
 public class MaintananceRegister
 {
     public static void main(String[] args) {
-        int total =0;
-        int amount;
-        System.out.println("Month\tAmount\tRunning\tRunning Total");
-        System.out.println("-------------------------------------");
-        for(int i=1;i<=12;i++)
-        {
-            if(i<=6)
-            {
-                amount=1800;
-            }
-            else
-            {
-                amount=2000;
-            }
-            total+=amount;
-            System.out.println(i+"\t"+amount+"\t"+total);
+        int arrears = 28000;
+        int payment = 2500;
+        int months = 0;
+
+        System.out.println("\nArrears Payment Details");
+
+        while (arrears > 0) {
+            arrears = arrears - payment;
+            months++;
+
+            System.out.println("Month " + months +" Balance = Rs. " + arrears);
         }
-        System.out.println("-------------------------------------");
-        System.out.println("The total maintance is : "+total); 
+
+        int overpaid = -arrears;
+
+        System.out.println("Months Taken = " + months);
+        System.out.println("Amount Overpaid = Rs. " + overpaid);
     }
 }
