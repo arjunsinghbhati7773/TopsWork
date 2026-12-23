@@ -1,0 +1,76 @@
+//1.Declare variables in Java to represent a Flipkart product: productName (String), price (double), inStock (boolean), and rating (float). Initialize each with sample values and print them.
+class Task1{
+    public static void main(String[] arsg){
+        String productName = "Laptop";
+        double price = 25679;
+        boolean inStock = true;
+        float rating = 4.7f;
+
+        System.out.println(productName + " " +  price + " " +  inStock + " " + rating);
+    }
+}
+//2.Write a Java program that takes a user's Zomato wallet balance (double) and applies a 10% cashback if the balance is above ₹500, otherwise no cashback. Use arithmetic and relational operators to calculate and display the final balance.
+import java.util.Scanner;
+class Task2{
+    public static void main(String[] a){
+        Scanner scn = new Scanner(System.in);
+        System.out.println("user's Zomato wallet balance : ");
+        double walletBalance = scn.nextDouble();        
+        if(walletBalance>500){
+            System.out.println("You are eligible for 10% cashback");
+        }
+        else{
+            System.out.println("You are not eligible for any CashBack");
+        }
+    }
+}
+//3.Create a Java snippet that checks if a user can book a movie ticket on BookMyShow: declare variables for userAge (int) and hasPaymentMethod (boolean). Use logical and relational operators to print 'Booking allowed' only if the user is 18 or older and has a payment method linked.
+import java.util.Scanner;
+
+class Task3{
+    public static void main(String[] args){
+        Scanner s = new Scanner(System.in);
+        System.out.println("Enter your age : ");
+        int userAge = s.nextInt();
+        System.out.println("Have you any payment Method (true/false) : ");
+        boolean hasPaymentMethod = s.nextBoolean();
+        if(hasPaymentMethod && userAge>=18){
+            System.out.println("Booking Allowed");
+        }
+        else{
+            System.out.println("Booking Not Allowed");
+        }
+    }
+}
+// 4. Write a Java program that takes an integer representing the number of unread WhatsApp messages and prints 'No new messages', 'Few messages', or 'Too many messages' using the ternary operator.<br><br><em><strong>Hint:</strong> Use nested ternary operators for three possible outputs.</em>
+import java.util.Scanner;
+
+class Task4{
+    public static void main(String[] arg){
+        Scanner s = new Scanner(System.in);
+        System.out.println("Enter the number of unread messsages : ");
+        int noMessage = s.nextInt();
+        System.out.println(
+        (noMessage == 0) ? "No new messages" :         
+        (noMessage <= 50) ?  "Few messages" : 
+        "Too many messages"
+        ); 
+    }
+}
+//5.Demonstrate both implicit and explicit type casting in Java by converting a float rating (e.g., 4.7) to an int and then back to double. Print all values to show the effect of casting.<br><br><em><strong>Constraint:</strong> Do not use any external libraries; use only standard Java casting syntax.</em>
+class Task5{
+    public static void main(String[] args){
+        float floatRating = 4.7f;
+        System.out.println("float Rating : " + floatRating);
+
+        //explicit casting 
+        int intRating = (int) floatRating;
+        System.out.println("explicit float to int : " + intRating);
+
+        
+        //implicit casting 
+        double doubleRating = intRating;
+        System.out.println("implicit int to double : " + doubleRating);
+        
+    }
+}
