@@ -9,8 +9,5 @@ public class MenuBoard
         System.out.println("pasta : 69");
         System.out.println("pizza : 115");
         System.out.println("noodels : 80");
-        System.out.println("Java Version: " + System.getProperty("java.version"));
-        System.out.println("Operating System: " + System.getProperty("os.name"));
-        System.out.println("Java first released in 1995 by Sun Microsystems");
     }
 }
