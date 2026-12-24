@@ -1,0 +1,5 @@
+Question  Compile and run 'MenuBoard.java' from a terminal or command prompt opened in its folder: compile with `javac MenuBoard.java`, run with `java MenuBoard`, 
+          and confirm that 'MenuBoard.class' appears next to the source file. Hint: If `javac` is not recognised, add the JDK `bin` folder to your PATH, then check with `javac
+          -version` and `java -version`.Constraint: Do not use the IDE's Run button for this task.
+Answer javac MenuBoard.java
+       java MenuBoard
