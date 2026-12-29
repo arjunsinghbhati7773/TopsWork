@@ -18,3 +18,18 @@ public class Book
         copiesAvailable++;
     }
 }
+double calculateFine(int daysLate)
+{
+    if (daysLate <= 0)
+    {
+        return 0;
+    }
+    else if (daysLate <= 7)
+    {
+        return daysLate * 2;
+    }
+    else
+    {
+        return 14 + ((daysLate - 7) * 5);
+    }
+}
