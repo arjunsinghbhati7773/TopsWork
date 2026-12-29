@@ -9,12 +9,24 @@ public class Member {
         this.city = city;
         this.monthlyFee = monthlyFee;
     }
-    public void showCard() 
-    {
-        System.out.println("Member ID: " + memberId +"Name: " + name +"City: " + city + "Monthly Fee: Rs. " + monthlyFee);
+    public void showCard() {
+        System.out.println("Member ID: " + memberId);
+        System.out.println("Name: " + name);
+        System.out.println("City: " + city);
+        System.out.println("Monthly Fee: Rs. " + monthlyFee);
     }
-    public double monthlyCharge() 
-    {
+    public double monthlyCharge() {
         return monthlyFee;
+    }
+    public double renewalAmount(int months) {
+        return months * monthlyCharge();
+    }
+    public double renewalAmount(int months, String couponCode) {
+        double amount = months * monthlyCharge();
+        if (couponCode.equals("GYM10")) 
+        {
+            amount = amount - (amount * 0.10);
+        }
+        return amount;
     }
 }
