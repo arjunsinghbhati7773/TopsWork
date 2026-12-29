@@ -5,7 +5,13 @@ public class Book
     String author;
     double price;
     int copiesAvailable;
-    boolean issueBook() {
+
+    // Static variable
+    static String libraryName = "Knowledge Hub Library";
+
+    // Existing methods
+    boolean issueBook() 
+    {
         if (copiesAvailable > 0) 
         {
             copiesAvailable--;
@@ -13,23 +19,38 @@ public class Book
         }
         return false;
     }
+
     void returnBook() 
     {
         copiesAvailable++;
     }
-}
-double calculateFine(int daysLate)
-{
-    if (daysLate <= 0)
+
+    double calculateFine(int daysLate)
     {
-        return 0;
+        if (daysLate <= 0)
+        {
+            return 0;
+        }
+        else if (daysLate <= 7)
+        {
+            return daysLate * 2;
+        }
+        else
+        {
+            return 14 + ((daysLate - 7) * 5);
+        }
     }
-    else if (daysLate <= 7)
+
+    // Static method
+    static int totalCopies(Book[] shelf)
     {
-        return daysLate * 2;
-    }
-    else
-    {
-        return 14 + ((daysLate - 7) * 5);
+        int total = 0;
+
+        for (int i = 0; i < shelf.length; i++)
+        {
+            total += shelf[i].copiesAvailable;
+        }
+
+        return total;
     }
 }
