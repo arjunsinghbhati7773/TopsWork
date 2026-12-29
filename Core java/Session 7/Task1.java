@@ -74,8 +74,12 @@ public class LibraryDesk
         System.out.println("\nFinal Member Details:");
         for (int i = 0; i < members.length; i++)
         {
-            System.out.println(members[i].memberName + "Books Issued: " + members[i].booksIssued
-            );
+            System.out.println(members[i].memberName + "Books Issued: " + members[i].booksIssued);
+            System.out.println("\nLate Return Fine:");
+            System.out.println("0 Days: ₹" + books[0].calculateFine(0));
+            System.out.println("5 Days: ₹" + books[0].calculateFine(5));
+            System.out.println("7 Days: ₹" + books[0].calculateFine(7));
+            System.out.println("12 Days: ₹" + books[0].calculateFine(12));
         }
     }
 }
