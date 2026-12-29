@@ -80,6 +80,8 @@ public class LibraryDesk
             System.out.println("5 Days: ₹" + books[0].calculateFine(5));
             System.out.println("7 Days: ₹" + books[0].calculateFine(7));
             System.out.println("12 Days: ₹" + books[0].calculateFine(12));
+            System.out.println(Book.libraryName);
+            System.out.println("Total Copies: " + Book.totalCopies(books));
         }
     }
 }
