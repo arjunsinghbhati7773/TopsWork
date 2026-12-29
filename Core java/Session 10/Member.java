@@ -23,8 +23,7 @@ public class Member {
     }
     public double renewalAmount(int months, String couponCode) {
         double amount = months * monthlyCharge();
-        if (couponCode.equals("GYM10")) 
-        {
+        if (couponCode.equals("GYM10")) {
             amount = amount - (amount * 0.10);
         }
         return amount;
